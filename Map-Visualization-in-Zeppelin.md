@@ -5,7 +5,7 @@ Visualization tools are getting matured in Zeppelin and we can have Helium exten
 1. Use Helium Leaflet map Plugin 
 2. Use Javascript code to manually plot graph
 
-## Using Helium code
+## Using Helium Extension
 In Zeppelin 0.8, Helium supports extensions registry and we can select Leaflet from Visualization section. 
 
 ![Leaflet Extension](20190106/leaflet-extension.png)
@@ -32,7 +32,7 @@ z.show(latLongDF)
 We will need to go in settings to map datapoints with latitude, longitude and header and the map gets plotted with automatic zoom set to accommodate all points provided in dataframe. This provides with nice UI in visualization section and we can select points to be shown on map using settings and we are done. This is the most simple and straight forward way but comes with limitation that we can only show points with bookmark sign on map.
 
 
-## Using Javascript code
+## Using Javascript Code
 In case we need to see more granular details by plotting specific shapes such as circle, rectangle etc. then we need to use a little crude way in which the Angular code can be used to show maps and we can pass data between pyspark and Angular using Zeppelin Context.
 
 Below code shows how the zeppelin can be used to show points and other shapes on leaflet graph. The key factor here is to pass data between pyspark and Angular interpreter. 
