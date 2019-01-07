@@ -1,4 +1,4 @@
-# Table of content
+# Table of Content
 
 Date | #Title
 --- | --- 
