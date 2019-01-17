@@ -1,0 +1,3 @@
+# January 19, 2019
+
+Google Cloud Platform is gaining popularity day by day because of various reasons. One of that is it's Offering in BigData vertical. In last week I got opportunity to work on Cloud Dataflow, this is an ETL Pipeline based on Apache Beam framework. Today we will look at how Dataflow deploys builtin template to Google Cloud platform which does various operations involving Cloud Storage and BigQuery. We will also see how a quick and simple Apache Beam Pipeline can be created and deployed on Cloud Dataflow.
